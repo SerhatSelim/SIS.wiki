@@ -1,0 +1,1 @@
+student information system is a reactjs app with firebase and material ui
